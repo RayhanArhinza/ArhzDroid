@@ -1,0 +1,28 @@
+[package]
+name = "arhzdroid"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "arhzdroid_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+tokio = { version = "1", features = ["process", "time", "sync", "macros", "rt-multi-thread"] }
+sysinfo = "0.33"
+dirs = "6"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
