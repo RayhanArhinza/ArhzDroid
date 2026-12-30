@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, shallowRef } from "vue";
-import logo from "../app-icon.svg";
+// Inlined as a data: URI it would be blocked by the CSP in tauri.conf.json.
+import logo from "../app-icon.svg?no-inline";
 import { useApp } from "./stores/app";
 import Dashboard from "./views/Dashboard.vue";
 import Devices from "./views/Devices.vue";

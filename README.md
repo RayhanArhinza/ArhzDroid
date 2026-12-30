@@ -43,7 +43,7 @@ Perangkat yang sedang berjalan juga terdeteksi oleh `flutter devices`.
 
 ArhzDroid **belum bisa mengunduh Android SDK atau system image sendiri**. Jika Android Studio sudah
 terpasang, SDK biasanya sudah ada dan terdeteksi otomatis. Jika belum, pasang
-[Command-line Tools](https://developer.android.com/studio#command-line-tools-only), lalu jalankan:
+[Command-line Tools](https://developer.android.com/studio#command-line-tools-only) (butuh Java/JDK 17 atau lebih baru), lalu jalankan:
 
 ```sh
 sdkmanager "platform-tools" "emulator" "platforms;android-35" "system-images;android-35;google_apis;x86_64"
@@ -60,10 +60,7 @@ sdkmanager "platform-tools" "emulator" "platforms;android-35" "system-images;and
 > **Windows menampilkan peringatan SmartScreen?** Installer ini belum ditandatangani secara digital.
 > Jika Anda mengunduhnya dari repository ini, klik **More info**, lalu **Run anyway**.
 
-## Batasan saat ini
-
-- Belum ada: unduh system image, pengelolaan snapshot, logcat langsung (streaming), dan backend QEMU.
-- Belum diuji menyeluruh: install APK, menjalankan beberapa perangkat sekaligus, dan Linux.
+## Data perangkat
 
 Data perangkat disimpan di `%LOCALAPPDATA%\ArhzDroidData` dan lokasinya bisa diubah di **Settings**.
 AVD milik Android Studio tidak disentuh.
